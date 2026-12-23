@@ -8,4 +8,11 @@ builtin = "history-watch"
 "~/.gitignore" = { mode = "track" }
 "~/AGENTS.md" = { mode = "track" }
 
+[tools]
+gh = "latest"
+node = "latest"
+fzf = "latest"
+ripgrep = "latest"
+go = "latest"
+neovim = "latest"
 
