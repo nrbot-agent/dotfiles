@@ -6,7 +6,7 @@ builtin = "history-watch"
 "~/.config/mise" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
 "~/.gitignore" = { mode = "track" }
-"~/AGENTS.md" = { source = "agents/AGENTS.md", mode = "track" }
+"~/AGENTS.md" = { source = "../agents/AGENTS.md", mode = "track" }
 
 [tools]
 gh = "latest"
