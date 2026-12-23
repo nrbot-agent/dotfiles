@@ -1,0 +1,8 @@
+[bootstrap.services.mise-history]
+builtin = "history-watch"
+
+[dotfiles]
+"~/.bashrc" = { mode = "track" }
+"~/.config/mise" = { mode = "track" }
+"~/.gitconfig" = { mode = "track" }
+"~/.gitignore" = { mode = "track" }
